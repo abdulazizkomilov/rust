@@ -1,0 +1,20 @@
+Exercises
+
+Oson: if va for
+
+1. DONE ✅ juftmi(n: i32) -> bool: son juft bo'lsa true.
+2. DONE ✅ uchtadan_kattasi(a: i32, b: i32, c: i32) -> i32: uchta sonning eng kattasi.
+3. TODO ☑️ yigindi_n(n: u32) -> u32: 1 dan n gacha sonlar yig'indisi.
+4. TODO ☑️ fizzbuzz(n: u32): 1 dan n gacha chiqaradi. 3 ga bo'linsa Fizz, 5 ga bo'linsa Buzz, ikkalasiga bo'linsa FizzBuzz, aks holda sonning o'zi.
+
+O'rta: sikl va slice
+
+5. TODO ☑️ tubmi(n: u32) -> bool: son tubmi? 0 va 1 tub emas.
+6. TODO ☑️ yigindi(sonlar: &[i32]) -> i32: barcha elementlar yig'indisi.
+7. TODO ☑️ eng_kattasi(sonlar: &[i32]) -> i32: eng katta element. Slice bo'sh emas deb hisoblang, lekin hamma son manfiy bo'lishi mumkin.
+
+Qiyinroq: borrowing va &str
+
+8.  TODO ☑️ ikkilantir(sonlar: &mut [i32]): har bir elementni joyida 2 ga ko'paytiradi, hech narsa qaytarmaydi.
+9.  TODO ☑️ unlilar_soni(s: &str) -> usize: a, e, i, o, u harflari soni. Harflarni s.chars() bilan aylanib chiqing.
+10. TODO ☑️ oxirgi_soz(s: &str) -> &str: oxirgi so'zni qaytaradi. first_wordga o'xshaydi. Bo'sh joy bo'lmasa, butun matn qaytadi.
