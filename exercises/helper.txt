@@ -10,7 +10,7 @@ Oson: if va for
 O'rta: sikl va slice
 
 5. DONE ✅ tubmi(n: u32) -> bool: son tubmi? 0 va 1 tub emas.
-6. TODO ☑️ yigindi(sonlar: &[i32]) -> i32: barcha elementlar yig'indisi.
+6. DONE ✅ yigindi(sonlar: &[i32]) -> i32: barcha elementlar yig'indisi.
 7. TODO ☑️ eng_kattasi(sonlar: &[i32]) -> i32: eng katta element. Slice bo'sh emas deb hisoblang, lekin hamma son manfiy bo'lishi mumkin.
 
 Qiyinroq: borrowing va &str
