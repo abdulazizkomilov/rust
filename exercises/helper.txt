@@ -15,6 +15,6 @@ O'rta: sikl va slice
 
 Qiyinroq: borrowing va &str
 
-8.  TODO ☑️ ikkilantir(sonlar: &mut [i32]): har bir elementni joyida 2 ga ko'paytiradi, hech narsa qaytarmaydi.
+8.  DONE ✅ ikkilantir(sonlar: &mut [i32]): har bir elementni joyida 2 ga ko'paytiradi, hech narsa qaytarmaydi.
 9.  TODO ☑️ unlilar_soni(s: &str) -> usize: a, e, i, o, u harflari soni. Harflarni s.chars() bilan aylanib chiqing.
 10. TODO ☑️ oxirgi_soz(s: &str) -> &str: oxirgi so'zni qaytaradi. first_wordga o'xshaydi. Bo'sh joy bo'lmasa, butun matn qaytadi.
