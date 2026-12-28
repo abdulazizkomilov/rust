@@ -4,7 +4,7 @@ Oson: if va for
 
 1. DONE ✅ juftmi(n: i32) -> bool: son juft bo'lsa true.
 2. DONE ✅ uchtadan_kattasi(a: i32, b: i32, c: i32) -> i32: uchta sonning eng kattasi.
-3. TODO ☑️ yigindi_n(n: u32) -> u32: 1 dan n gacha sonlar yig'indisi.
+3. DONE ✅ yigindi_n(n: u32) -> u32: 1 dan n gacha sonlar yig'indisi.
 4. TODO ☑️ fizzbuzz(n: u32): 1 dan n gacha chiqaradi. 3 ga bo'linsa Fizz, 5 ga bo'linsa Buzz, ikkalasiga bo'linsa FizzBuzz, aks holda sonning o'zi.
 
 O'rta: sikl va slice
